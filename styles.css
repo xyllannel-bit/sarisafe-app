@@ -1,5 +1,6 @@
 /* SariSafe styles – GCash-inspired look. Linked from index.html */
-:root{--ink:#1c2b4a;
+:root{
+      --ink:#1c2b4a;
       --mut:#667394;
       --bg:#eef3fb;
       --card:#fff;
@@ -10,7 +11,7 @@
       --grn:#12a150;
       --amb:#c77700;
       --sh:0 4px 16px #0b3a8a14;
-     }
+}
 
 *{
       box-sizing:border-box;
