@@ -197,8 +197,7 @@ input[type=number]{
       appearance:textfield;
 }
 
-input::
--webkit-outer-spin-button,
+input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button
 {
       -webkit-appearance:none;
@@ -530,7 +529,7 @@ dialog.alert{
 }
 
 .priv-doc ul{
-      argin:4px 0 10px;
+      margin:4px 0 10px;
       padding-left:20px;
 }
 
