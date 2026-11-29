@@ -123,34 +123,42 @@ main{
 }
 
 section[hidden]{display:none}
-.wallet{background:linear-gradient(135deg,#1a8cff,#0057d9);
-        color:#fff;
-        border-radius:20px;
-        padding:16px 18px;
-        margin-bottom:12px;
-        box-shadow:0 8px 24px #0057d955;
-       }
+.wallet{
+      background:linear-gradient(135deg,#1a8cff,#0057d9);
+      color:#fff;
+      border-radius:20px;
+      padding:16px 18px;
+      margin-bottom:12px;
+      box-shadow:0 8px 24px #0057d955;
+}
 
-.wl{display:flex;
-    justify-content:space-between;
-    align-items:center;
-    font-size:.9rem;
-   }
+.wl{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      font-size:.9rem;
+}
 
-.wallet b{display:block;
-          font-size:2rem;
-          margin:2px 0 10px;
-         }
+.wallet b{
+      display:block;
+      font-size:2rem;
+      margin:2px 0 10px;
+}
 
-.wsub{display:flex;
+.wsub{
+      display:flex;
       gap:28px;
       font-size:.85rem;
-     }
-.wsub small{display:block;
-            opacity:.8;
-           }
-.wsub span{font-weight:700;
-      }
+}
+
+.wsub small{
+      display:block;
+      opacity:.8;
+}
+
+.wsub span{
+      font-weight:700;
+}
 
 #eye{
       background:#fff3;
@@ -176,11 +184,12 @@ h2{
       margin:0 0 10px;
 }
 
-label{display:block;
+label{
+      display:block;
       font-size:.88rem;
       color:var(--mut);
       margin:10px 0 4px;
-     }
+}
 
 input,select,textarea{
       width:100%;
@@ -215,8 +224,7 @@ canvas:focus-visible
 
 .row{
       display:grid;
-      grid-template-columns:repeat
-            (auto-fit,minmax(170px,1fr));
+      grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
       gap:10px;
 }
 
@@ -314,8 +322,8 @@ btn.red{
 
 #ref{
       font-size:1.35rem;
-     letter-spacing:2px;
-     font-variant-numeric:tabular-nums;
+      letter-spacing:2px;
+      font-variant-numeric:tabular-nums;
       font-weight:600;
 }
 
@@ -329,44 +337,44 @@ canvas{
 }
 
 .seg {
-  display: flex;
-  gap: 10px;
+      display: flex;
+      gap: 10px;
 }
 
 .seg label {
-  position: relative;
-  flex: 1;
-  margin: 0;
-  border: 2px solid var(--line);
-  border-radius: 14px;
-  padding: 12px;
-  text-align: center;
-  cursor: pointer;
-  background: #fff;
-  color: var(--ink);
-  font-weight: 700;
-  transition: background .15s, color .15s, border-color .15s, transform .15s, box-shadow .15s;
+      position: relative;
+      flex: 1;
+      margin: 0;
+      border: 2px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      text-align: center;
+      cursor: pointer;
+      background: #fff;
+      color: var(--ink);
+      font-weight: 700;
+      transition: background .15s, color .15s, border-color .15s, transform .15s, box-shadow .15s;
 }
 
 /* Hover effect matching .hbtns .btn */
 .seg label:hover {
-  background: #e6f1ff;
-  color: #0040c8;
-  border-color: var(--blue);
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px #0003;
+      background: #e6f1ff;
+      color: #0040c8;
+      border-color: var(--blue);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px #0003;
 }
 
 .seg label:active {
-  transform: translateY(0) scale(.97);
+      transform: translateY(0) scale(.97);
 }
 
 /* Selected / Chosen state */
 .seg label:has(input:checked) {
-  border-color: var(--blue);
-  background: var(--blue);
-  color: #fff;
-  box-shadow: 0 4px 12px #007cff44;
+      border-color: var(--blue);
+      background: var(--blue);
+      color: #fff;
+      box-shadow: 0 4px 12px #007cff44;
 }
 
 /* Optional: Distinct Green (Cash In) & Red/Blue (Cash Out) when chosen */
@@ -384,20 +392,22 @@ canvas{
 */
 
 .seg label:has(input:focus-visible) {
-  outline: 3px solid #007cff44;
+      outline: 3px solid #007cff44;
 }
 
 .seg input {
-  position: absolute;
-  opacity: 0;
-  width: 0;
-  height: 0;
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
 }
+
 table{
       width:100%;
       border-collapse:collapse;
       font-size:.88rem;
 }
+
 th,td{
       text-align:left;
       padding:8px;
@@ -424,7 +434,7 @@ th{
 
 .st.Pending{
       color:var(--amb)}.st.Duplicate{color:var(--red);
-            }
+}
 
 .note{
       font-size:.85rem;
@@ -471,7 +481,7 @@ th{
       display:block;
       height:100%;
       background:var(--grn)}.bar.hi i{background:var(--red);
-      }
+}
 
 dialog{
       border:0;
@@ -490,7 +500,7 @@ dialog.alert{
       border:4px solid var(--red);
       animation:shake .4s}dialog.alert h3{color:var(--red);
       margin-top:0;
-      }
+}
 
 #toast{
       position:fixed;
@@ -514,9 +524,10 @@ dialog.alert{
       text-decoration:underline;
 }
 
-.priv-doc{font-size:.92rem;
-          line-height:1.5;
-         }
+.priv-doc{
+      font-size:.92rem;
+      line-height:1.5;
+}
 
 .priv-doc h3{
       font-size:1rem;
@@ -567,7 +578,6 @@ dialog.pin{
       transition:background .12s,transform .12s;
 }
 
-
 .dots i.on{
       background:var(--blue);
       transform:scale(1.15);
@@ -589,7 +599,6 @@ dialog.pin{
       margin:0 0 8px;
 }
 
-
 .pad{
       display:grid;
       grid-template-columns:repeat(3,1fr);
@@ -609,9 +618,10 @@ dialog.pin{
       transition:transform .08s,background .1s;
 }
 
-.pad button:active{transform:scale(.92);
-                   background:#cfe3ff;
-                  }
+.pad button:active{
+      transform:scale(.92);
+      background:#cfe3ff;
+}
 
 .pad .x{
       background:none;
@@ -621,53 +631,55 @@ dialog.pin{
 }
 
 @keyframes shake{
-      20%,60%{transform:translateX(-8px);
-             }
-      40%,80%{transform:translateX(8px);                                           }
+      20%,60%{transform:translateX(-8px);}
+      40%,80%{transform:translateX(8px);}
 }
+
 @media(prefers-reduced-motion:reduce){
-      *{animation-duration:.01ms!important;transition:none!important}}
+      *{animation-duration:.01ms!important;transition:none!important}
+}
 
 /* ==========================================================================
    POS TRANSACTION LOG HEADER BANNER
    ========================================================================== */
 .log-head {
-  background: linear-gradient(135deg, #0066ff, #0040c8);
-  color: #fff;
-  border-radius: 18px;
-  padding: 16px 18px;
-  margin-bottom: 12px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-  box-shadow: 0 6px 20px #0057d933;
-  border: 1.5px solid #3b82f6;
+      background: linear-gradient(135deg, #0066ff, #0040c8);
+      color: #fff;
+      border-radius: 18px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      box-shadow: 0 6px 20px #0057d933;
+      border: 1.5px solid #3b82f6;
 }
 
 .log-head h2 {
-  color: #fff;
-  font-size: 1.15rem;
-  font-weight: 800;
-  margin: 0 0 2px;
-  letter-spacing: .2px;
+      color: #fff;
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin: 0 0 2px;
+      letter-spacing: .2px;
 }
 
 .log-head .note {
-  color: #dbe9ff;
-  margin: 0;
-  font-weight: 600;
+      color: #dbe9ff;
+      margin: 0;
+      font-weight: 600;
 }
 
 .log-head .chip {
-  background: #fff;
-  color: var(--blue2);
-  font-weight: 800;
-  font-size: .8rem;
-  padding: 5px 14px;
-  box-shadow: 0 2px 8px #0002;
+      background: #fff;
+      color: var(--blue2);
+      font-weight: 800;
+      font-size: .8rem;
+      padding: 5px 14px;
+      box-shadow: 0 2px 8px #0002;
 }
+
 /* Transaction history grouped by day */
 .day{
       border:1px solid var(--line);
@@ -731,159 +743,160 @@ dialog.pin{
    ========================================================================== */
 dialog:has(.rcpt-head),
 dialog:has(.rcpt-body) {
-  background: #f4f8ff;
-  border: 2.5px solid #0057d9;
-  border-radius: 22px;
-  padding: 0;
-  max-width: 420px;
-  max-height: 92vh;
-  overflow-y: auto;
-  box-shadow: 0 16px 40px #0b2a5a44;
-  animation: rcptPop .22s cubic-bezier(.16, 1, .3, 1);
+      background: #f4f8ff;
+      border: 2.5px solid #0057d9;
+      border-radius: 22px;
+      padding: 0;
+      max-width: 420px;
+      max-height: 92vh;
+      overflow-y: auto;
+      box-shadow: 0 16px 40px #0b2a5a44;
+      animation: rcptPop .22s cubic-bezier(.16, 1, .3, 1);
 }
 
 @keyframes rcptPop {
-  from { opacity: 0; transform: translateY(14px) scale(.96); }
-  to   { opacity: 1; transform: translateY(0) scale(1); }
+      from { opacity: 0; transform: translateY(14px) scale(.96); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 /* Blue Header Banner */
 .rcpt-head {
-  background: linear-gradient(135deg, #0066ff, #0040c8);
-  color: #fff;
-  text-align: center;
-  padding: 18px 16px 16px;
-  border-bottom: 2.5px dashed #93c5fd;
+      background: linear-gradient(135deg, #0066ff, #0040c8);
+      color: #fff;
+      text-align: center;
+      padding: 18px 16px 16px;
+      border-bottom: 2.5px dashed #93c5fd;
 }
 
 .rcpt-head h3,
 .rcpt-head h2 {
-  color: #fff;
-  font-size: 1.25rem;
-  font-weight: 800;
-  margin: 8px 0 2px;
-  letter-spacing: .3px;
+      color: #fff;
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin: 8px 0 2px;
+      letter-spacing: .3px;
 }
 
 .rcpt-head .note {
-  color: #dbe9ff;
-  font-weight: 600;
+      color: #dbe9ff;
+      font-weight: 600;
 }
 
 /* "Transaction Saved" Pill */
 .rcpt-ok {
-  display: inline-block;
-  background: #dcfce7;
-  color: #14532d;
-  border: 1.5px solid #22c55e;
-  font-weight: 800;
-  font-size: .82rem;
-  padding: 4px 14px;
-  border-radius: 999px;
-  box-shadow: 0 2px 8px #0003;
+      display: inline-block;
+      background: #dcfce7;
+      color: #14532d;
+      border: 1.5px solid #22c55e;
+      font-weight: 800;
+      font-size: .82rem;
+      padding: 4px 14px;
+      border-radius: 999px;
+      box-shadow: 0 2px 8px #0003;
 }
 
 /* Receipt Details Box */
 .rcpt-body {
-  display: flex;
-  flex-direction: column;
-  background: #fff;
-  margin: 14px 14px 0;
-  padding: 6px 14px;
-  border-radius: 14px;
-  border: 2px solid #94b8e8;
-  box-shadow: 0 4px 12px #0b3a8a12;
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+      margin: 14px 14px 0;
+      padding: 6px 14px;
+      border-radius: 14px;
+      border: 2px solid #94b8e8;
+      box-shadow: 0 4px 12px #0b3a8a12;
 }
 
 /* Individual Rows */
 .rcpt-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  font-size: .92rem;
-  padding: 7px 0;
-  border-bottom: 1.5px solid #cbd5e1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: .92rem;
+      padding: 7px 0;
+      border-bottom: 1.5px solid #cbd5e1;
 }
 
 .rcpt-row:last-child {
-  border-bottom: none;
+      border-bottom: none;
 }
 
 /* Left Labels */
 .rcpt-row span:first-child {
-  color: #475569;
-  font-weight: 600;
+      color: #475569;
+      font-weight: 600;
 }
 
 /* Right Values — Bold & Crisp */
 .rcpt-row span:last-child {
-  text-align: right;
-  color: var(--ink);
-  font-weight: 700;
+      text-align: right;
+      color: var(--ink);
+      font-weight: 700;
 }
 
 /* Hide the print-only receipt container on screen */
 #printArea {
-  display: none;
+      display: none;
 }
 
 @media print {
-  body > *:not(#printArea) {
-    display: none !important;
-  }
-  #printArea {
-    display: block !important;
-    padding: 20px;
-    font-family: Arial, sans-serif;
-    color: #000;
-  }
+      body > *:not(#printArea) {
+            display: none !important;
+      }
+      
+      #printArea {
+            display: block !important;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            color: #000;
+      }
 }
 
 .rcpt-row:nth-child(6) span:first-child {
-  color: var(--blue2);
-  font-weight: 800;
+      color: var(--blue2);
+      font-weight: 800;
 }
 
 .rcpt-row:nth-child(6) span:last-child {
-  color: var(--blue2);
-  font-size: 1.12rem;
-  font-weight: 800;
+      color: var(--blue2);
+      font-size: 1.12rem;
+      font-weight: 800;
 }
 
 /* Signature Box */
 .rcpt-sig {
-  margin: 12px 14px 0;
-  padding: 10px 12px;
-  background: #fff;
-  border: 2px dashed #6495ed;
-  border-radius: 14px;
-  text-align: center;
+      margin: 12px 14px 0;
+      padding: 10px 12px;
+      background: #fff;
+      border: 2px dashed #6495ed;
+      border-radius: 14px;
+      text-align: center;
 }
 
 .rcpt-sig .note {
-  display: block;
-  margin-bottom: 6px;
-  font-weight: 700;
-  color: var(--blue2);
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 700;
+      color: var(--blue2);
 }
 
 .rcpt-sig .bigsig {
-  max-height: 95px;
-  object-fit: contain;
-  margin-top: 2px;
-  background: #f8fbff;
-  border: 1.5px solid #94b8e8;
-  border-radius: 10px;
-  padding: 4px;
+      max-height: 95px;
+      object-fit: contain;
+      margin-top: 2px;
+      background: #f8fbff;
+      border: 1.5px solid #94b8e8;
+      border-radius: 10px;
+      padding: 4px;
 }
 
 /* Bottom Action Buttons */
 dialog:has(.rcpt-head) .btns,
 dialog:has(.rcpt-body) .btns {
-  padding: 12px 14px 16px;
-  margin-top: 0;
-  justify-content: center;
+      padding: 12px 14px 16px;
+      margin-top: 0;
+      justify-content: center;
 }
 
 /* Pending queue & Log filter pills */
@@ -904,103 +917,104 @@ dialog:has(.rcpt-body) .btns {
    ENHANCED "VIEW TRANSACTION" DETAIL MODAL (MATCHES POP-UP RECEIPT)
    ========================================================================== */
 dialog.view {
-  background: #f4f8ff;
-  border: 2.5px solid #0057d9;
-  border-radius: 22px;
-  padding: 0;
-  max-width: 440px;
-  max-height: 92vh;
-  overflow-y: auto;
-  box-shadow: 0 16px 40px #0b2a5a44;
-  animation: rcptPop .22s cubic-bezier(.16, 1, .3, 1);
+      background: #f4f8ff;
+      border: 2.5px solid #0057d9;
+      border-radius: 22px;
+      padding: 0;
+      max-width: 440px;
+      max-height: 92vh;
+      overflow-y: auto;
+      box-shadow: 0 16px 40px #0b2a5a44;
+      animation: rcptPop .22s cubic-bezier(.16, 1, .3, 1);
 }
 
 .detail h2,
 .detail h3:first-child {
-  background: linear-gradient(135deg, #0066ff, #0040c8);
-  color: #fff;
-  text-align: center;
-  font-size: 1.2rem;
-  font-weight: 800;
-  margin: 0 0 14px;
-  padding: 18px 16px;
-  border-bottom: 2.5px dashed #93c5fd;
+      background: linear-gradient(135deg, #0066ff, #0040c8);
+      color: #fff;
+      text-align: center;
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin: 0 0 14px;
+      padding: 18px 16px;
+      border-bottom: 2.5px dashed #93c5fd;
 }
 
 .detail .dl {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 12px;
-  background: #fff;
-  margin: 0 14px;
-  padding: 9px 14px;
-  font-size: .92rem;
-  border-left: 2px solid #94b8e8;
-  border-right: 2px solid #94b8e8;
-  border-bottom: 1.5px solid #cbd5e1;
-  color: var(--ink);
-  font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      background: #fff;
+      margin: 0 14px;
+      padding: 9px 14px;
+      font-size: .92rem;
+      border-left: 2px solid #94b8e8;
+      border-right: 2px solid #94b8e8;
+      border-bottom: 1.5px solid #cbd5e1;
+      color: var(--ink);
+      font-weight: 700;
 }
 
 .detail .dl:first-of-type {
-  border-top: 2px solid #94b8e8;
-  border-radius: 14px 14px 0 0;
+      border-top: 2px solid #94b8e8;
+      border-radius: 14px 14px 0 0;
 }
 
 .detail .dl:last-of-type {
-  border-bottom: 2px solid #94b8e8;
-  border-radius: 0 0 14px 14px;
-  margin-bottom: 12px;
+      border-bottom: 2px solid #94b8e8;
+      border-radius: 0 0 14px 14px;
+      margin-bottom: 12px;
 }
 
 .detail .dl b {
-  color: #475569;
-  font-weight: 600;
-  text-align: left;
+      color: #475569;
+      font-weight: 600;
+      text-align: left;
 }
 
 .detail h3:not(:first-child) {
-  margin: 12px 14px 6px;
-  font-size: .92rem;
-  font-weight: 700;
-  color: var(--blue2);
-  text-align: center;
+      margin: 12px 14px 6px;
+      font-size: .92rem;
+      font-weight: 700;
+      color: var(--blue2);
+      text-align: center;
 }
 
 .detail .bigsig {
-  display: block;
-  width: calc(100% - 28px);
-  max-height: 110px;
-  object-fit: contain;
-  margin: 0 14px 12px;
-  padding: 6px;
-  background: #fff;
-  border: 2px dashed #6495ed;
-  border-radius: 14px;
+      display: block;
+      width: calc(100% - 28px);
+      max-height: 110px;
+      object-fit: contain;
+      margin: 0 14px 12px;
+      padding: 6px;
+      background: #fff;
+      border: 2px dashed #6495ed;
+      border-radius: 14px;
 }
 
 dialog.view .btns {
-  padding: 6px 14px 18px;
-  margin-top: 0;
-  justify-content: center;
+      padding: 6px 14px 18px;
+      margin-top: 0;
+      justify-content: center;
 }
 
 /* ==========================================================================
    PRINT LAYOUT & HIDDEN PRINT CONTAINER
    ========================================================================== */
 #printArea {
-  display: none;
+      display: none;
 }
 
 @media print {
-  body > *:not(#printArea) {
-    display: none !important;
-  }
-  #printArea {
-    display: block !important;
-    padding: 20px;
-    font-family: Arial, sans-serif;
-    color: #000;
-  }
+      body > *:not(#printArea) {
+            display: none !important;
+      }
+      
+      #printArea {
+            display: block !important;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            color: #000;
+      }
 }
